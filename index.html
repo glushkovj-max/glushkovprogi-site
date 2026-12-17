@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glushkov Progi — студия разработки программного обеспечения</title>
+<meta name="description" content="Glushkov Progi — небольшая студия разработки: веб-приложения, внутренние сервисы, интеграции и автоматизация. Работаем удалённо, с 2019 года.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://glushkovprogi.com/">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      <span class="brand-mark" aria-hidden="true">GP</span>
+      <span class="brand-text">Glushkov&nbsp;Progi</span>
+    </a>
+    <nav class="nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#process">Как работаем</a>
+      <a href="#stack">Технологии</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <p class="kicker">Разработка программного обеспечения</p>
+      <h1>Небольшая студия, которая делает рабочие программы, а не презентации</h1>
+      <p class="lead">
+        Пишем веб-приложения, внутренние сервисы и автоматизацию процессов. Беремся за задачи,
+        где важны сроки и предсказуемый результат: от небольшого сервиса до интеграции нескольких систем.
+      </p>
+      <p class="hero-actions">
+        <a class="btn btn-primary" href="#contacts">Обсудить задачу</a>
+        <a class="btn btn-ghost" href="#services">Что мы делаем</a>
+      </p>
+      <ul class="facts">
+        <li><strong>с 2019 года</strong><span>на рынке разработки</span></li>
+        <li><strong>40+</strong><span>завершённых проектов</span></li>
+        <li><strong>удалённо</strong><span>работаем по всей России</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="wrap">
+      <h2>Услуги</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Веб-приложения</h3>
+          <p>Личные кабинеты, панели управления, внутренние порталы. Разработка с нуля и доработка существующего кода.</p>
+        </article>
+        <article class="card">
+          <h3>Автоматизация</h3>
+          <p>Убираем ручную работу: выгрузки, отчёты, обмен данными между системами, регламентные задачи по расписанию.</p>
+        </article>
+        <article class="card">
+          <h3>Интеграции и API</h3>
+          <p>Связываем между собой CRM, склад, 1С и внешние сервисы. Проектируем и документируем программные интерфейсы.</p>
+        </article>
+        <article class="card">
+          <h3>Поддержка</h3>
+          <p>Сопровождение работающих систем: исправления, обновления, небольшие доработки по запросу.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section section-alt">
+    <div class="wrap">
+      <h2>Как работаем</h2>
+      <ol class="steps">
+        <li><strong>Разбор задачи.</strong> Уточняем, что нужно получить и как поймём, что получилось.</li>
+        <li><strong>План и сроки.</strong> Делим работу на этапы, фиксируем порядок и ориентировочные даты.</li>
+        <li><strong>Разработка.</strong> Показываем промежуточный результат, правки вносим по ходу.</li>
+        <li><strong>Передача и поддержка.</strong> Отдаём код и документацию, при необходимости остаёмся на сопровождении.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="stack" class="section">
+    <div class="wrap">
+      <h2>Технологии</h2>
+      <p class="muted">Подбираем инструменты под задачу, а не наоборот. Основной набор:</p>
+      <ul class="tags">
+        <li>Python</li><li>JavaScript</li><li>C#</li><li>PostgreSQL</li><li>MySQL</li>
+        <li>Linux</li><li>Docker</li><li>Nginx</li><li>REST API</li><li>1С</li>
+      </ul>
+      <p class="muted small">
+        Работаем и с «унаследованным» кодом: сначала разбираемся в существующей системе,
+        затем аккуратно поправляем.
+      </p>
+    </div>
+  </section>
+
+  <section id="contacts" class="section section-alt">
+    <div class="wrap">
+      <h2>Контакты</h2>
+      <div class="contact">
+        <p>
+          Опишите задачу письмом — ответим в течение рабочего дня и скажем, реально ли уложиться в ваши сроки.
+        </p>
+        <p class="contact-line">
+          Почта: <a href="mailto:office@glushkovprogi.com">office@glushkovprogi.com</a>
+        </p>
+        <p class="muted small">Работаем удалённо. Реквизиты и договор — по запросу.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>© <span id="year">2026</span> Glushkov Progi</p>
+    <p><a href="privacy.html">Политика конфиденциальности</a></p>
+  </div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
