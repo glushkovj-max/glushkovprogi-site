@@ -1,0 +1,451 @@
+/* ==========================================================================
+   Глушков Проги — base.css
+   Токены дизайна, сброс, типографика, служебные классы.
+   ========================================================================== */
+
+/* --- Токены ------------------------------------------------------------- */
+
+:root {
+  /* Палитра: «инженерный чертёж» — графит, медь, бирюза */
+  --ink-900: #070a0e;
+  --ink-800: #0a0e13;
+  --ink-700: #111823;
+  --ink-600: #17202c;
+  --ink-500: #1e2937;
+  --ink-400: #2a3746;
+  --ink-300: #3b4a5c;
+
+  --copper-500: #f0a63c;
+  --copper-600: #d98a1f;
+  --copper-400: #f7bd6b;
+  --teal-500: #4fd1c5;
+  --teal-600: #2fa79c;
+  --blue-500: #7c9cff;
+  --red-500: #ff7a6b;
+
+  /* Семантические переменные — тёмная тема по умолчанию */
+  --bg: var(--ink-800);
+  --bg-elev: var(--ink-700);
+  --bg-elev-2: var(--ink-600);
+  --bg-sunken: var(--ink-900);
+  --line: #22303f;
+  --line-soft: #1a2531;
+  --line-strong: #33465a;
+
+  --text: #e8eef5;
+  --text-dim: #9aa9ba;
+  --text-faint: #6b7c8f;
+  --text-invert: #0a0e13;
+
+  --accent: var(--copper-500);
+  --accent-hover: var(--copper-400);
+  --accent-ink: #1a1206;
+  --accent-2: var(--teal-500);
+  --accent-3: var(--blue-500);
+
+  --grid-line: rgba(120, 160, 200, 0.07);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 6px 20px -6px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 24px 60px -24px rgba(0, 0, 0, 0.7);
+  --glow: 0 0 0 1px rgba(240, 166, 60, 0.35), 0 8px 30px -12px rgba(240, 166, 60, 0.35);
+
+  /* Типографика */
+  --font-sans: "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue",
+    "Noto Sans", Arial, sans-serif;
+  --font-mono: "Cascadia Mono", "Cascadia Code", Consolas, "SF Mono",
+    "DejaVu Sans Mono", "Liberation Mono", monospace;
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.8125rem;
+  --fs-base: 1rem;
+  --fs-md: 1.0625rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 1.5rem;
+  --fs-2xl: 1.875rem;
+  --fs-3xl: 2.375rem;
+  --fs-4xl: 3rem;
+  --fs-5xl: 3.75rem;
+
+  /* Ритм и геометрия */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  --wrap: 1180px;
+  --wrap-narrow: 760px;
+  --header-h: 68px;
+
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 220ms;
+}
+
+/* Светлая тема — «тёплая бумага» */
+:root[data-theme="light"] {
+  --bg: #f6f4ef;
+  --bg-elev: #ffffff;
+  --bg-elev-2: #efece4;
+  --bg-sunken: #e9e5db;
+  --line: #d9d2c5;
+  --line-soft: #e5e0d5;
+  --line-strong: #c3b9a7;
+
+  --text: #171c22;
+  --text-dim: #55606d;
+  --text-faint: #7d8794;
+  --text-invert: #ffffff;
+
+  --accent: #a85f0c;
+  --accent-hover: #8c4d06;
+  --accent-ink: #ffffff;
+  --accent-2: #0d7a71;
+  --accent-3: #3a5bd9;
+
+  --grid-line: rgba(60, 80, 110, 0.08);
+  --shadow-sm: 0 1px 2px rgba(40, 30, 10, 0.08);
+  --shadow-md: 0 6px 20px -8px rgba(40, 30, 10, 0.18);
+  --shadow-lg: 0 24px 60px -28px rgba(40, 30, 10, 0.28);
+  --glow: 0 0 0 1px rgba(168, 95, 12, 0.3), 0 8px 30px -14px rgba(168, 95, 12, 0.3);
+}
+
+/* --- Сброс -------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 16px);
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--fs-md);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent-hover);
+  text-decoration-color: currentColor;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--line);
+  margin: var(--sp-6) 0;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 35%, transparent);
+  color: var(--text);
+}
+
+/* --- Типографика -------------------------------------------------------- */
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  margin: 0 0 var(--sp-4);
+  line-height: 1.18;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.3rem + 3.2vw, var(--fs-4xl));
+  letter-spacing: -0.03em;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.1rem + 1.7vw, var(--fs-3xl));
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  font-size: clamp(1.15rem, 1rem + 0.7vw, var(--fs-xl));
+}
+
+h4 {
+  font-size: var(--fs-lg);
+}
+
+p {
+  margin: 0 0 var(--sp-4);
+}
+
+p:last-child,
+ul:last-child,
+ol:last-child {
+  margin-bottom: 0;
+}
+
+strong,
+b {
+  font-weight: 650;
+  color: var(--text);
+}
+
+small {
+  font-size: var(--fs-sm);
+}
+
+code,
+kbd,
+samp,
+pre {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+}
+
+code {
+  background: var(--bg-elev-2);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.1em 0.38em;
+  color: var(--accent-2);
+  white-space: nowrap;
+}
+
+pre {
+  background: var(--bg-sunken);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--sp-4) var(--sp-5);
+  overflow-x: auto;
+  line-height: 1.6;
+  margin: 0 0 var(--sp-5);
+  tab-size: 2;
+}
+
+pre code {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--text);
+  white-space: pre;
+}
+
+kbd {
+  background: var(--bg-elev-2);
+  border: 1px solid var(--line-strong);
+  border-bottom-width: 2px;
+  border-radius: var(--radius-sm);
+  padding: 0.1em 0.4em;
+  font-size: 0.8em;
+}
+
+blockquote {
+  margin: 0 0 var(--sp-5);
+  padding: var(--sp-2) 0 var(--sp-2) var(--sp-5);
+  border-left: 3px solid var(--accent);
+  color: var(--text-dim);
+}
+
+blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+ul,
+ol {
+  margin: 0 0 var(--sp-4);
+  padding-left: 1.35em;
+}
+
+li {
+  margin-bottom: var(--sp-2);
+}
+
+li::marker {
+  color: var(--accent);
+}
+
+/* --- Доступность -------------------------------------------------------- */
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--sp-4);
+  z-index: 200;
+  background: var(--accent);
+  color: var(--accent-ink);
+  padding: var(--sp-3) var(--sp-5);
+  border-radius: 0 0 var(--radius) var(--radius);
+  font-weight: 650;
+  text-decoration: none;
+  transition: top var(--dur) var(--ease);
+}
+
+.skip-link:focus {
+  top: 0;
+  color: var(--accent-ink);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* --- Служебные классы --------------------------------------------------- */
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin-inline: auto;
+  padding-inline: var(--sp-5);
+}
+
+.wrap--narrow {
+  max-width: var(--wrap-narrow);
+}
+
+.stack > * + * {
+  margin-top: var(--sp-4);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  letter-spacing: 0.02em;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: var(--sp-3);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.lead {
+  font-size: var(--fs-lg);
+  line-height: 1.6;
+  color: var(--text-dim);
+  max-width: 62ch;
+}
+
+.muted {
+  color: var(--text-dim);
+}
+
+.faint {
+  color: var(--text-faint);
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mx-auto {
+  margin-inline: auto;
+}
+
+/* Сетка-чертёж: тонкая миллиметровка на фоне */
+.blueprint {
+  background-image: linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* Печать */
+@media print {
+  .site-header,
+  .site-footer,
+  .to-top,
+  .search-overlay {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+}
