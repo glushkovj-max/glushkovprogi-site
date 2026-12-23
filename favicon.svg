@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="GP">
-  <rect width="64" height="64" rx="14" fill="#2f5bea"/>
-  <text x="32" y="42" text-anchor="middle" font-family="-apple-system, Segoe UI, Roboto, Arial, sans-serif"
-        font-size="26" font-weight="700" fill="#ffffff">GP</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Глушков Проги</title>
+  <rect width="64" height="64" rx="14" fill="#0a0e13"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="#33465a" stroke-width="2"/>
+  <path d="M16 20h17l-9 12 9 12H16M39 20h9v24h-9" fill="none" stroke="#f0a63c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="51" cy="13" r="4" fill="#4fd1c5"/>
 </svg>
