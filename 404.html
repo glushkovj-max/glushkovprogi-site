@@ -1,19 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Страница не найдена — Glushkov Progi</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0e13">
+  <meta name="description" content="Запрошенная страница не найдена.">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Страница не найдена — Глушков Проги</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script src="assets/js/site.js" defer></script>
 </head>
 <body>
-<main class="section">
-  <div class="wrap">
-    <h2>Страница не найдена</h2>
-    <p class="muted">Возможно, адрес указан с ошибкой или страница была перемещена.</p>
-    <p><a href="/">← Вернуться на главную</a></p>
-  </div>
-</main>
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header">
+    <div class="site-header__inner wrap">
+      <a class="brand" href="index.html" aria-label="Глушков Проги — на главную">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" rx="8" fill="none" stroke="currentColor" opacity=".35"/>
+          <path d="M11 13h10l-5 7 5 7H11M24 13h5v14h-5" fill="none" stroke="#f0a63c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__text"><span class="brand__name">Глушков Проги</span><span class="brand__tag">прикладная разработка</span></span>
+      </a>
+      <nav class="nav" data-nav aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="services.html">Услуги</a></li>
+          <li><a class="nav__link" href="process.html">Как работаем</a></li>
+          <li><a class="nav__link" href="stack.html">Технологии</a></li>
+          <li><a class="nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-btn" type="button" data-theme-toggle data-label-dark="Включить тёмную тему" data-label-light="Включить светлую тему" aria-label="Переключить цветовую тему" aria-pressed="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42m0-12.72-1.42 1.42M7.06 16.94l-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" data-nav-toggle aria-label="Открыть меню" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="error-page blueprint">
+    <div class="wrap wrap--narrow text-center">
+      <div class="error-page__code" aria-hidden="true">404</div>
+      <span class="eyebrow">Маршрут не найден</span>
+      <h1>Такой страницы здесь нет</h1>
+      <p class="lead mx-auto">Адрес мог измениться или в нём есть ошибка. Вернитесь на главную либо перейдите к нужному разделу.</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn" href="index.html">На главную</a>
+        <a class="btn btn--ghost" href="contacts.html">Связаться</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Глушков Проги</p>
+        <p><a href="index_en.html" lang="en">English version</a></p>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
