@@ -1,13 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://glushkovprogi.com/</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/index_en.html" />
   </url>
   <url>
-    <loc>https://glushkovprogi.com/privacy.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <priority>0.3</priority>
+    <loc>https://glushkovprogi.com/index_en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/index_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/services.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/services.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/services_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/services_en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/services.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/services_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/process.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/process.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/process_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/process_en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/process.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/process_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/stack.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/stack.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/stack_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/stack_en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/stack.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/stack_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/contacts.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/contacts.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/contacts_en.html" />
+  </url>
+  <url>
+    <loc>https://glushkovprogi.com/contacts_en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://glushkovprogi.com/contacts.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://glushkovprogi.com/contacts_en.html" />
   </url>
 </urlset>
